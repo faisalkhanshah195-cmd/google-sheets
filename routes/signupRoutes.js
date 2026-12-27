@@ -1,7 +1,7 @@
 
 import express from "express";
 import validateSignup from "../middleware/validation.js";
-import googleSheets from "../config/googleSheets.js";
+import googleSheets from "../config/googlesheets.js";
 
 const router = express.Router();
 
