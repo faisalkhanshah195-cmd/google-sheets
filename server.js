@@ -12,6 +12,8 @@ import googleSheets from "./config/googleSheets.js";
 dotenv.config();
 
 const app = express();
+// Trust the Vercel proxy for client IP identification
+app.set("trust proxy", 1);
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
