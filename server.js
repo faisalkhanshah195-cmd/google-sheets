@@ -7,7 +7,7 @@ import helmet from "helmet";
 import rateLimit from "express-rate-limit";
 
 import signupRoutes from "./routes/signupRoutes.js";
-import googleSheets from "./config/googlesheets.js";
+import googleSheets from "./config/googleSheets.js";
 
 dotenv.config();
 
